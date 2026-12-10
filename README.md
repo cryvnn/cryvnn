@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=500&size=35&duration=1&pause=1000&color=F7F7F7&multiline=true&repeat=false&width=435&lines=i'm+yaroslav" alt="Typing SVG" /></a>
 
-building reproductive systems, pushing to a software engineer
+building reproducible systems, pushing to a software engineer
 
 tools: macos / zsh / warp / vscode / wireguard         
 stack: rust / python / docker / kubernetes / cloudflare
